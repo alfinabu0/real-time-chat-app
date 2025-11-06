@@ -1,0 +1,5 @@
+ignoredBuiltDependencies:
+  - bufferutil
+
+onlyBuiltDependencies:
+  - argon2
